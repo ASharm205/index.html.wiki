@@ -6,7 +6,7 @@ Welcome to the index.html wiki!
 <section class="assign-det">
 <h2>Problem statement: Dining hall food view planners are focused on the user’s satisfaction </h2>
 <p>
-[Insert the text of your problem statement here]
+Dining hall food needs to have apps that students use so they can see the food options throughout all the dining halls. 
 </p>
 </section>
 </section>
